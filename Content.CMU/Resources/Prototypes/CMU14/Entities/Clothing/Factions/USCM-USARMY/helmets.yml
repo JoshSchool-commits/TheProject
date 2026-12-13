@@ -267,3 +267,15 @@
       Snow: CMU14/Clothing/JungleHats/m50tankerhelmet.rsi
       Classic: CMU14/Clothing/JungleHats/m50tankerhelmet.rsi
       Urban: CMU14/Clothing/JungleHats/m50tankerhelmet.rsi
+
+
+- type: entity
+  parent: RMCMarineHelmetBase
+  id: CMUMovieHelmet
+  name: Desert M10 Helmet
+  description: Standard Issue Helmet used by United States Colonial Marines (From Aliens 1986).
+  components:
+  - type: Sprite
+    sprite: CMU14/Clothing/USCMMovie/uscmmoviehelmet.rsi
+  - type: Clothing
+    sprite: CMU14/Clothing/USCMMovie/uscmmoviehelmet.rsi
