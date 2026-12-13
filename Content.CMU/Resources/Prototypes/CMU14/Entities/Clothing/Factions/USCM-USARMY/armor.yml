@@ -561,3 +561,12 @@
   - type: ClothingSpeedModifier # heavy armor speed
     walkModifier: .62
     sprintModifier: .62
+
+- type: entity
+  parent: AU14BaseArmor
+  id: CMUUSCMMovieArmor
+  name: M3 Pattern Personal Armor
+  description: A set of M3 armor, standard issue for the United States Colonial Marines (from the Movie Aliens 1986).
+  components:
+  - type: Sprite
+    sprite: CMU14/Clothing/USCMMovie/uscmmoviearmorone.rsi
