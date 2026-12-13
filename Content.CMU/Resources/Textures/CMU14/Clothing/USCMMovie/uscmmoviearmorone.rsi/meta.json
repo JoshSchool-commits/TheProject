@@ -1,7 +1,8 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Sprited by Josh",
+  "copyright": "Made by Josh",
+  "size": {
     "x": 32,
     "y": 32
   },
